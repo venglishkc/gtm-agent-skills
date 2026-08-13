@@ -1,0 +1,7 @@
+interface:
+  display_name: "LinkedIn Monitor"
+  short_description: "Verify connection status without changing state"
+  brand_color: "#0A66C2"
+  default_prompt: "Use $linkedin-monitor to check this target list and propose safe next actions."
+policy:
+  allow_implicit_invocation: true

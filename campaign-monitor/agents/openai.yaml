@@ -1,0 +1,7 @@
+interface:
+  display_name: "Campaign Monitor"
+  short_description: "Validate research and prepare gated campaigns"
+  brand_color: "#7C3AED"
+  default_prompt: "Use $campaign-monitor to validate this research packet and prepare campaign drafts."
+policy:
+  allow_implicit_invocation: true

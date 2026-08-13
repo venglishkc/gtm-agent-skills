@@ -1,0 +1,7 @@
+interface:
+  display_name: "Outbound Agent"
+  short_description: "Research, draft, approve, and verify outbound"
+  brand_color: "#2563EB"
+  default_prompt: "Use $outbound-agent to review due prospects and prepare approval-gated outreach."
+policy:
+  allow_implicit_invocation: true

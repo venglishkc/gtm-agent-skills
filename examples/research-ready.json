@@ -1,0 +1,26 @@
+{
+  "batch_id": "fixture-batch-001",
+  "as_of": "2026-08-13",
+  "leads": [
+    {
+      "lead_id": "lead-001",
+      "organization": "Beacon Systems",
+      "website": "https://example.com",
+      "verified_email": "jordan@example.com",
+      "suppressed": false,
+      "issue": "The public request-demo path requires seven fields.",
+      "angle": "Offer a short conversion-friction review.",
+      "sources": ["https://example.com/demo"]
+    },
+    {
+      "lead_id": "lead-002",
+      "organization": "Cedar Group",
+      "website": "https://example.org",
+      "verified_email": null,
+      "suppressed": false,
+      "issue": "The contact path does not identify an owner.",
+      "angle": "Hold until a recipient is verified.",
+      "sources": ["https://example.org/contact"]
+    }
+  ]
+}

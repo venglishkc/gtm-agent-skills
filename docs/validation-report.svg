@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">GTM Agent Skills offline validation report</title>
+  <desc id="desc">Three validated skills with approval boundaries and fixture tests.</desc>
+  <rect width="1200" height="630" fill="#0b1020"/>
+  <rect x="70" y="65" width="1060" height="500" rx="26" fill="#121a2f" stroke="#2b3b66" stroke-width="2"/>
+  <text x="120" y="135" fill="#f8fafc" font-family="Segoe UI,Arial" font-size="38" font-weight="700">GTM Agent Skills</text>
+  <text x="120" y="178" fill="#93a4c7" font-family="Segoe UI,Arial" font-size="22">Offline package and guardrail validation</text>
+  <g font-family="Segoe UI,Arial">
+    <rect x="120" y="225" width="960" height="78" rx="14" fill="#18233e"/>
+    <circle cx="160" cy="264" r="15" fill="#22c55e"/><text x="195" y="273" fill="#f8fafc" font-size="24">outbound-agent</text><text x="720" y="273" fill="#86efac" font-size="22">PASS - exact send approval</text>
+    <rect x="120" y="323" width="960" height="78" rx="14" fill="#18233e"/>
+    <circle cx="160" cy="362" r="15" fill="#22c55e"/><text x="195" y="371" fill="#f8fafc" font-size="24">linkedin-monitor</text><text x="720" y="371" fill="#86efac" font-size="22">PASS - read-only default</text>
+    <rect x="120" y="421" width="960" height="78" rx="14" fill="#18233e"/>
+    <circle cx="160" cy="460" r="15" fill="#22c55e"/><text x="195" y="469" fill="#f8fafc" font-size="24">campaign-monitor</text><text x="720" y="469" fill="#86efac" font-size="22">PASS - inactive until approved</text>
+    <text x="120" y="535" fill="#93a4c7" font-size="18">Fictional fixtures only. No live contacts, sends, or commercial outcomes claimed.</text>
+  </g>
+</svg>
